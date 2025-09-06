@@ -1,0 +1,106 @@
+.stock-chart {
+  margin-bottom: 16px;
+}
+
+.stock-chart .ant-card-head {
+  border-bottom: 1px solid #f0f0f0;
+  padding: 0 16px;
+}
+
+.stock-chart .ant-card-head-title {
+  padding: 12px 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.stock-chart .ant-card-extra {
+  padding: 12px 0;
+}
+
+.stock-chart .ant-card-body {
+  padding: 16px;
+}
+
+.chart-container {
+  width: 100%;
+  background: #fff;
+  border-radius: 4px;
+}
+
+/* 工具栏样式 */
+.stock-chart .ant-select {
+  border-radius: 4px;
+}
+
+.stock-chart .ant-btn {
+  border-radius: 4px;
+}
+
+/* 响应式设计 */
+@media (max-width: 1200px) {
+  .stock-chart .ant-card-extra {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .stock-chart .ant-card-extra .ant-space-item {
+    margin: 2px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .stock-chart .ant-card-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .stock-chart .ant-card-extra {
+    width: 100%;
+    justify-content: flex-start;
+    margin-top: 8px;
+  }
+  
+  .stock-chart .ant-card-head-title {
+    padding: 8px 0;
+    font-size: 14px;
+  }
+  
+  .stock-chart .ant-card-body {
+    padding: 8px;
+  }
+  
+  /* 移动端工具栏布局 */
+  .stock-chart .ant-card-extra .ant-space {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+  
+  .stock-chart .ant-select,
+  .stock-chart .ant-btn {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .chart-container {
+    overflow-x: auto;
+    min-width: 320px;
+  }
+  
+  .stock-chart .ant-card-extra .ant-space-item {
+    margin: 2px 4px;
+  }
+  
+  .stock-chart .ant-select {
+    min-width: 60px;
+  }
+}
+
+/* 图表加载状态 */
+.chart-container .echarts-for-react {
+  transition: opacity 0.3s ease;
+}
+
+.chart-container .echarts-for-react[data-loading="true"] {
+  opacity: 0.6;
+}

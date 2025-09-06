@@ -1,0 +1,340 @@
+.data-page {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.data-header {
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.data-header h3 {
+  margin-bottom: 8px !important;
+  color: #262626;
+}
+
+.system-stats {
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.system-stats .ant-statistic {
+  text-align: center;
+}
+
+.system-stats .ant-statistic-title {
+  color: #666;
+  font-size: 13px;
+}
+
+.system-stats .ant-statistic-content {
+  color: #262626;
+  font-weight: 600;
+}
+
+.last-sync-stat {
+  text-align: center;
+  padding: 8px 0;
+}
+
+.stat-title {
+  color: #666;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.stat-value {
+  color: #262626;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* 数据操作卡片 */
+.data-import-card,
+.data-sync-card {
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.data-import-card .ant-card-head,
+.data-sync-card .ant-card-head {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.upload-dragger {
+  border-radius: 8px !important;
+  background: #fafafa !important;
+}
+
+.upload-dragger.ant-upload-drag-hover {
+  border-color: #1890ff !important;
+  background: #f0f9ff !important;
+}
+
+.sync-controls {
+  padding: 16px 0;
+}
+
+.sync-controls .ant-progress {
+  margin-bottom: 16px;
+}
+
+/* 数据状态表格 */
+.data-status-card {
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.data-status-card .ant-table-thead > tr > th {
+  background: #fafafa;
+  font-weight: 600;
+}
+
+.data-status-card .ant-table-tbody > tr:hover > td {
+  background: #f0f9ff;
+}
+
+/* 帮助信息卡片 */
+.help-card {
+  border-radius: 8px;
+}
+
+.format-section {
+  margin-bottom: 20px;
+}
+
+.format-section h5 {
+  margin-bottom: 12px !important;
+  color: #262626;
+  font-weight: 600;
+}
+
+.format-example {
+  background: #f6f8fa;
+  border: 1px solid #e1e4e8;
+  border-radius: 6px;
+  padding: 16px;
+  font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #24292e;
+  overflow-x: auto;
+}
+
+.field-list {
+  padding-left: 16px;
+  margin: 0;
+}
+
+.field-list li {
+  margin-bottom: 8px;
+  color: #666;
+  line-height: 1.5;
+}
+
+.field-list li strong {
+  color: #262626;
+  font-weight: 600;
+}
+
+/* 响应式设计 */
+@media (max-width: 1200px) {
+  .system-stats .ant-col {
+    margin-bottom: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .data-page {
+    padding: 0;
+  }
+  
+  .data-header,
+  .system-stats,
+  .data-import-card,
+  .data-sync-card,
+  .data-status-card,
+  .help-card {
+    margin-bottom: 16px;
+    border-radius: 6px;
+  }
+  
+  .data-header .ant-card-body,
+  .system-stats .ant-card-body,
+  .data-import-card .ant-card-body,
+  .data-sync-card .ant-card-body,
+  .data-status-card .ant-card-body,
+  .help-card .ant-card-body {
+    padding: 16px 12px;
+  }
+  
+  .data-header h3 {
+    font-size: 18px !important;
+  }
+  
+  .system-stats .ant-statistic {
+    margin-bottom: 12px;
+  }
+  
+  .system-stats .ant-statistic-content {
+    font-size: 18px !important;
+  }
+  
+  .upload-dragger {
+    padding: 20px 16px !important;
+  }
+  
+  .ant-upload-text {
+    font-size: 14px !important;
+  }
+  
+  .ant-upload-hint {
+    font-size: 12px !important;
+  }
+  
+  .sync-controls {
+    padding: 12px 0;
+  }
+  
+  .data-status-card .ant-table-thead > tr > th,
+  .data-status-card .ant-table-tbody > tr > td {
+    padding: 8px 4px;
+    font-size: 12px;
+  }
+  
+  .format-section {
+    margin-bottom: 16px;
+  }
+  
+  .format-example {
+    padding: 12px;
+    font-size: 11px;
+  }
+  
+  .field-list {
+    padding-left: 12px;
+  }
+  
+  .field-list li {
+    margin-bottom: 6px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .data-header .ant-card-body,
+  .system-stats .ant-card-body,
+  .data-import-card .ant-card-body,
+  .data-sync-card .ant-card-body,
+  .data-status-card .ant-card-body,
+  .help-card .ant-card-body {
+    padding: 12px 8px;
+  }
+  
+  .data-header h3 {
+    font-size: 16px !important;
+  }
+  
+  .system-stats .ant-col {
+    margin-bottom: 12px;
+  }
+  
+  .system-stats .ant-statistic-content {
+    font-size: 16px !important;
+  }
+  
+  .stat-value {
+    font-size: 14px;
+  }
+  
+  .upload-dragger {
+    padding: 16px 12px !important;
+  }
+  
+  .format-example {
+    padding: 8px;
+    font-size: 10px;
+  }
+  
+  .field-list li {
+    font-size: 12px;
+  }
+}
+
+/* 状态标签样式 */
+.ant-tag {
+  border-radius: 4px;
+  font-size: 11px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.ant-tag .anticon {
+  font-size: 10px;
+}
+
+/* 进度条样式 */
+.ant-progress-line {
+  margin-bottom: 8px;
+}
+
+.ant-progress-text {
+  color: #666;
+  font-size: 12px;
+}
+
+/* 统计数字动画 */
+.system-stats .ant-statistic-content-value {
+  transition: all 0.3s ease;
+}
+
+/* 卡片悬浮效果 */
+.data-import-card,
+.data-sync-card,
+.data-status-card,
+.help-card {
+  transition: box-shadow 0.3s ease;
+}
+
+.data-import-card:hover,
+.data-sync-card:hover,
+.data-status-card:hover,
+.help-card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* 表格滚动条 */
+.data-status-card .ant-table-body::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+
+.data-status-card .ant-table-body::-webkit-scrollbar-thumb {
+  background: #d9d9d9;
+  border-radius: 3px;
+}
+
+.data-status-card .ant-table-body::-webkit-scrollbar-thumb:hover {
+  background: #bfbfbf;
+}
+
+.data-status-card .ant-table-body::-webkit-scrollbar-track {
+  background: #f5f5f5;
+}
+
+/* 动画效果 */
+.data-page > .ant-card {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

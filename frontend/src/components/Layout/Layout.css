@@ -1,0 +1,182 @@
+.app-layout {
+  min-height: 100vh;
+}
+
+.app-sider {
+  box-shadow: 2px 0 8px 0 rgba(29, 35, 41, 0.05);
+  z-index: 10;
+}
+
+.app-logo {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.app-main {
+  transition: margin-left 0.2s;
+}
+
+.app-header {
+  background: #001529;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 9;
+}
+
+.app-content {
+  background: #f0f2f5;
+  min-height: calc(100vh - 64px);
+  padding: 24px;
+  overflow-x: hidden;
+}
+
+.content-wrapper {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* 菜单项样式 */
+.app-sider .ant-menu-item {
+  margin: 4px 8px;
+  border-radius: 6px;
+  height: 40px;
+  line-height: 40px;
+  transition: all 0.2s;
+}
+
+.app-sider .ant-menu-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.app-sider .ant-menu-item-selected {
+  background-color: #1890ff !important;
+}
+
+.app-sider .ant-menu-item-selected::after {
+  display: none;
+}
+
+/* 响应式设计 */
+@media (max-width: 1200px) {
+  .app-content {
+    padding: 16px;
+  }
+  
+  .app-header {
+    padding: 0 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-content {
+    padding: 12px;
+    min-height: calc(100vh - 56px);
+  }
+  
+  .app-header {
+    height: 56px;
+    padding: 0 12px;
+  }
+  
+  .app-header .ant-typography {
+    font-size: 16px;
+  }
+  
+  /* 移动端隐藏不必要的元素 */
+  .app-header .ant-space:last-child {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-content {
+    padding: 8px;
+  }
+  
+  .app-header {
+    padding: 0 8px;
+  }
+  
+  .content-wrapper {
+    padding: 0;
+  }
+}
+
+/* 抽屉样式覆盖 */
+.ant-drawer-body {
+  padding: 0;
+}
+
+.ant-drawer-header {
+  background: #001529;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.ant-drawer-title {
+  color: white;
+}
+
+.ant-drawer-close {
+  color: white;
+}
+
+.ant-drawer-close:hover {
+  color: #1890ff;
+}
+
+/* 滚动条优化 */
+.app-content::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.app-content::-webkit-scrollbar-thumb {
+  background: #d9d9d9;
+  border-radius: 3px;
+}
+
+.app-content::-webkit-scrollbar-thumb:hover {
+  background: #bfbfbf;
+}
+
+.app-content::-webkit-scrollbar-track {
+  background: #f5f5f5;
+}
+
+/* 动画效果 */
+.app-layout * {
+  transition: all 0.2s ease;
+}
+
+.app-sider .ant-menu {
+  transition: none;
+}
+
+/* 暗色主题适配 */
+@media (prefers-color-scheme: dark) {
+  .app-content {
+    background: #141414;
+  }
+}
+
+/* 打印样式 */
+@media print {
+  .app-sider,
+  .app-header {
+    display: none;
+  }
+  
+  .app-content {
+    padding: 0;
+    background: white;
+  }
+}
